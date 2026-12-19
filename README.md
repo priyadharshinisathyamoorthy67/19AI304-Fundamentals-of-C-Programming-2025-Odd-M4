@@ -41,7 +41,15 @@
 ### Step 14: 
   Stop
 # Program:
+<img width="859" height="571" alt="Screenshot 2026-12-19 211618" src="https://github.com/user-attachments/assets/95f7f3a2-cef5-446c-97e9-72f9ea5b0170" />
+<img width="867" height="629" alt="Screenshot 2026-12-19 211637" src="https://github.com/user-attachments/assets/a66916f2-4818-4235-9e59-cda00ab6c368" />
+<img width="863" height="334" alt="Screenshot 2026-12-19 211701" src="https://github.com/user-attachments/assets/b6df93bc-c8f7-4667-a4ae-f56a395753df" />
+
+
+
 # Output:
+<img width="458" height="127" alt="Screenshot 2026-12-19 211708" src="https://github.com/user-attachments/assets/5573391b-ae95-4f6e-90eb-7b0c6bb6cc78" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -89,7 +97,13 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 13: 
   Stop
 # Program:
+<img width="857" height="575" alt="Screenshot 2026-12-19 212020" src="https://github.com/user-attachments/assets/2ce95267-6865-4230-92ea-e1b28ea2fc01" />
+<img width="859" height="326" alt="Screenshot 2026-12-19 212031" src="https://github.com/user-attachments/assets/931cb95d-7c6f-4d16-99c2-2bb146be76c9" />
+
+
 # Output:
+<img width="301" height="112" alt="Screenshot 2026-12-19 212037" src="https://github.com/user-attachments/assets/44a6c197-6b11-451d-8d6a-6b63aeb1f67d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -137,7 +151,15 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11: 
  Stop
 # Program:
+
+<img width="840" height="608" alt="Screenshot 2026-12-19 212249" src="https://github.com/user-attachments/assets/2ccb97a0-92c5-46e3-92c4-8cb8c651b8d4" />
+<img width="857" height="429" alt="Screenshot 2026-12-19 212304" src="https://github.com/user-attachments/assets/950c2b70-56e7-4a70-90da-d0beb6594597" />
+
+
 # Output:
+
+<img width="678" height="151" alt="Screenshot 2026-12-19 212314" src="https://github.com/user-attachments/assets/43805b09-756d-449e-a131-37f55ebcecc8" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -145,45 +167,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M4
 # IAPR-4- Module 4 - FoC
 # Ex.No:19
-  Build a C program to print the elements of a given 4×4 matrix in spiral order starting from the top-left element and moving clockwise,using a user-defined parameterized function without return spiralPrint().
-# Date : 
-# Aim:
- To build a C program to display the elements of a 2D array in spiral form, traversing the outer elements first and then moving inward in a clockwise direction, using a user-defined parameterized function without return spiralPrint().
-# Algorithm:
-### Step 1:
-  Start
-### Step 2: 
-  Include the standard input-output library: #include<stdio.h>.  
-### Step 3: 
-  Define constants `R` and `C` for the number of rows and columns in the matrix.
-### Step 4: 
-  Declare a function `spiralPrint(int m, int n, int a[R][C])` to print the matrix in spiral order.
-### Step 5: 
-  Inside `spiralPrint()` function:
- - Initialize variables:  
-   - `k = 0` → starting row index  
-   - `l = 0` → starting column index  
-   - `m` → ending row index  
-   - `n` → ending column index  
- - Repeat the following while `k < m` and `l < n`:
-   - a. **Print the top row from left to right**:  
-     - Loop from column `l` to `n-1` and print `a[k][i]`.  
-     - Increment `k`.       
-   - b. **Print the last column from top to bottom**:  
-     - Loop from row `k` to `m-1` and print `a[i][n-1]`.  
-     - Decrement `n`.       
-   - c. **If `k < m`, print the bottom row from right to left**:  
-     - Loop from column `n-1` to `l` and print `a[m-1][i]`.  
-     - Decrement `m`.       
-   - d. **If `l < n`, print the first column from bottom to top**:  
-     - Loop from row `m-1` to `k` and print `a[i][l]`.  
-     - Increment `l`.
-### Step 6: 
-  In the `main()` function:
-- Declare and initialize a 4×4 matrix `a`.  
-- Call `spiralPrint(R, C, a)` to print the elements in spiral order.
-### Step 7: 
-  Stop
+  <img width="678" height="151" alt="Screenshot 2026-12-19 212314" src="https://github.com/user-attachments/assets/e3cc3828-984d-4185-848e-5be765a0688e" />
+
 # Program:
 # Output:
 # Result: 
