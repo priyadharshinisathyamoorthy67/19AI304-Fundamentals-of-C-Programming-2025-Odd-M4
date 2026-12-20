@@ -216,6 +216,7 @@ Step 7:
 Stop
 
 Program:
+
 <img width="867" height="612" alt="Screenshot 2026-12-20 130027" src="https://github.com/user-attachments/assets/3edc546f-ff4e-4cd9-9889-933704e97038" />
 <img width="865" height="609" alt="Screenshot 2026-12-20 130047" src="https://github.com/user-attachments/assets/7d6a01e2-ca57-4548-870d-2fbca6518faf" />
 <img width="854" height="155" alt="Screenshot 2026-12-20 130100" src="https://github.com/user-attachments/assets/4b4a3e90-f6cc-4bc4-9cd8-09e8ec51462c" />
@@ -223,6 +224,7 @@ Program:
 
 
 Output:
+
 <img width="628" height="127" alt="Screenshot 2026-12-20 130125" src="https://github.com/user-attachments/assets/690de21c-0184-4bc0-8c99-5382a800dfe2" />
 
 Result:
